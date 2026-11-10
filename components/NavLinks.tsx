@@ -12,7 +12,7 @@ export default function NavLinks({ items }: { items: NavItem[] }) {
   const current = pending ?? pathname; // el destino se marca al instante
 
   return (
-    <nav className="flex items-center gap-1 overflow-x-auto" aria-label="Principal">
+    <nav className="flex items-center gap-1" aria-label="Principal">
       {items.map((it) => {
         const active = it.href === "/" ? current === "/" : current.startsWith(it.href);
         return (
