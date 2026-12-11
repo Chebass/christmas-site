@@ -35,7 +35,7 @@ export default function LetterReader({
           </div>
           <Stamp id={letter.stamp} size={48} />
         </div>
-        <div className="scroll-soft font-hand mt-5 min-h-0 flex-1 overflow-y-auto whitespace-pre-wrap pr-2 text-xl leading-9 text-ink">
+        <div className="scroll-soft font-accent mt-5 min-h-0 flex-1 overflow-y-auto whitespace-pre-wrap pr-2 text-xl leading-9 text-ink">
           {letter.body}
         </div>
         <div className="mt-6 flex flex-wrap justify-end gap-3">

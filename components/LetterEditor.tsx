@@ -88,7 +88,7 @@ export default function LetterEditor({
           placeholder="Asunto de la carta"
           maxLength={80}
           aria-label="Asunto"
-          className="font-display mt-2 w-full border-b border-ink/20 bg-transparent py-2 text-xl outline-none transition-colors placeholder:font-accent placeholder:text-ink/35 focus-visible:border-red"
+          className="font-accent mt-2 w-full border-b border-ink/20 bg-transparent py-2 text-xl outline-none transition-colors placeholder:text-ink/35 focus-visible:border-red"
         />
 
         {/* Solo esta zona hace scroll */}
@@ -98,13 +98,13 @@ export default function LetterEditor({
           placeholder="Querida mía, hoy quería contarte…"
           aria-label="Contenido de la carta"
           autoFocus
-          className="scroll-soft font-hand mt-3 min-h-[110px] w-full flex-1 resize-none bg-[linear-gradient(transparent_35px,rgba(43,33,24,0.13)_36px)] bg-[length:100%_36px] bg-local pr-2 text-xl leading-9 outline-none placeholder:font-accent placeholder:text-ink/35"
+          className="scroll-soft font-accent mt-3 min-h-[110px] w-full flex-1 resize-none bg-[linear-gradient(transparent_35px,rgba(43,33,24,0.13)_36px)] bg-[length:100%_36px] bg-local pr-2 text-xl leading-9 outline-none placeholder:font-accent placeholder:text-ink/35"
         />
 
         <div className="mt-4 flex flex-wrap items-center justify-between gap-x-6 gap-y-3">
           <fieldset className="flex items-center gap-2">
             <legend className="sr-only">Estampilla</legend>
-            <span className="font-accent mr-1 text-lg text-red-deep" aria-hidden>
+            <span className="mr-1 text-base font-medium" aria-hidden>
               Estampilla
             </span>
             {STAMPS.map((s) => (
