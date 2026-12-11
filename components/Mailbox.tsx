@@ -24,11 +24,13 @@ type Partner = { id: string; display_name: string; avatar_url: string | null } |
 
 export default function Mailbox({
   meId,
+  meName,
   partner,
   inbox,
   sent,
 }: {
   meId: string;
+  meName: string;
   partner: Partner;
   inbox: Letter[];
   sent: Letter[];
@@ -149,7 +151,7 @@ export default function Mailbox({
           <LetterReader
             key="reader"
             letter={reading.letter}
-            fromName={reading.mine ? "Tú" : partner?.display_name ?? ""}
+            fromName={reading.mine ? meName : partner?.display_name ?? ""}
             canReply={!reading.mine}
             onClose={() => setReading(null)}
             onReply={() => {

@@ -19,10 +19,12 @@ async function Data() {
   ]);
 
   const partner = profiles?.find((p) => p.id !== user.id) ?? null;
+  const meName = profiles?.find((p) => p.id === user.id)?.display_name ?? "Tú";
 
   return (
     <Mailbox
       meId={user.id}
+      meName={meName}
       partner={partner}
       inbox={(inbox ?? []) as Letter[]}
       sent={(sent ?? []) as Letter[]}
